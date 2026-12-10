@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&amp;family=Barlow:wght@400;500;600;700&amp;display=swap">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Ali Fakhrabadi","jobTitle":"Python Backend, AI Automation & DevOps Engineer","url":"https://ali-fakhrabadi.github.io/","image":"https://ali-fakhrabadi.github.io/assets/img/portrait.webp","sameAs":["https://github.com/ali-fakhrabadi","https://www.upwork.com/freelancers/~01dc1d75276dfc3ca2"],"knowsAbout":["Python","FastAPI","Django REST Framework","PostgreSQL","n8n","LLM","Ollama","Docker","Kubernetes","Terraform","Ansible","Prometheus","Grafana","Network Security"]}
+{"@context":"https://schema.org","@type":"Person","name":"Ali Fakhrabadi","jobTitle":"Python Backend, AI Automation & DevOps Engineer","url":"https://ali-fakhrabadi.github.io/","image":"https://ali-fakhrabadi.github.io/assets/img/portrait-full.webp","sameAs":["https://github.com/ali-fakhrabadi","https://www.upwork.com/freelancers/~01dc1d75276dfc3ca2"],"knowsAbout":["Python","FastAPI","Django REST Framework","PostgreSQL","n8n","LLM","Ollama","Docker","Kubernetes","Terraform","Ansible","Prometheus","Grafana","Network Security"]}
 </script>
 <style>
 :root{--paper:#F3F2ED;--paper2:#EDECE5;--ink:#12332C;--deep:#0E3B33;--mint:#2FC4A8;--muted:#33544C;--soft:#4B6D65;--line:#1E5548;--on-deep:#F3F2ED;--on-deep-muted:#BFD4CF;--chip:#E4E9E6;--chip-line:#CFD8D4;--white:#fff;--head:Archivo,"Arial Black",system-ui,sans-serif;--body:Barlow,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
@@ -65,9 +65,10 @@ h2{font-family:var(--head);font-weight:800;font-size:22px;margin:0 0 14px;letter
 .last::before{content:"";position:absolute;left:-14px;right:-18px;top:22px;bottom:6px;background:var(--mint);z-index:0}
 .last span{position:relative}
 .tagline{margin:30px 0 26px;font-size:19px;line-height:1.6;color:var(--muted);max-width:560px}
-.photo{position:relative;width:260px;height:260px;justify-self:end}
-.photo::before{content:"";position:absolute;left:16px;top:18px;width:100%;height:100%;border-radius:50%;background:var(--mint)}
-.photo img{position:relative;display:block;width:100%;height:100%;border-radius:50%;border:6px solid var(--paper2);object-fit:cover}
+.photo{position:relative;width:320px;height:540px;justify-self:end;align-self:end;margin-bottom:-52px}
+.photo::before{content:"";position:absolute;left:10px;top:70px;width:300px;height:300px;border-radius:50%;background:var(--mint)}
+.photo::after{content:"";position:absolute;left:-6px;top:54px;width:300px;height:300px;border-radius:50%;border:2px solid var(--deep);opacity:.35}
+.photo img{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:100%;width:auto;max-width:none;z-index:1;filter:drop-shadow(0 18px 24px rgba(14,59,51,.18))}
 .rule{height:2px;background:linear-gradient(to right,var(--deep) 0%,var(--mint) 24%,rgba(47,196,168,.3) 60%,rgba(47,196,168,0) 100%)}
 
 /* profile + grid */
@@ -134,7 +135,9 @@ footer a{color:var(--soft)}
   .wrap{padding:0 20px}
   .hero::before{display:none}
   .hero .wrap{grid-template-columns:1fr;gap:28px;padding-top:36px}
-  .photo{justify-self:start;width:180px;height:180px;order:-1}
+  .photo{justify-self:center;width:260px;height:440px;margin-bottom:-36px}
+  .photo::before{left:15px;top:60px;width:230px;height:230px}
+  .photo::after{left:3px;top:46px;width:230px;height:230px}
   .first{font-size:46px}.last{font-size:44px}.last::before{top:16px}
   .roles{order:2;padding-bottom:0}
   .cols,.projects,.skills,.focus{grid-template-columns:1fr}
@@ -176,7 +179,7 @@ footer a{color:var(--soft)}
       <p class="tagline">I build Python backends, self-hosted AI automation and the infrastructure that keeps them running, and I measure what I ship.</p>
       <a class="btn dark" href="https://www.upwork.com/freelancers/~01dc1d75276dfc3ca2" rel="noopener" target="_blank">Hire me on Upwork →</a>
     </div>
-    <div class="photo"><img src="assets/img/portrait.webp" width="400" height="400" alt="Portrait of Ali Fakhrabadi" fetchpriority="high"></div>
+    <div class="photo"><img src="assets/img/portrait-full.webp" width="460" height="1100" alt="Ali Fakhrabadi in a dark suit" fetchpriority="high"></div>
   </div>
 </div>
 <div class="rule"></div>
